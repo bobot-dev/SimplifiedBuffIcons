@@ -40,7 +40,7 @@ namespace SimplifiedBuffIcons
         
         public static void Init(ConfigFile configFile)
         {
-            stackedChefMarks = configFile.Bind("Chef", "Combined Cooking Marks", true, 
+            stackedChefMarks = configFile.Bind("Chef", "Combined Cooking Marks", false, 
                 "Stacks all of chefs \"mark\" buffs into one icon that changes based on which ones are applied.");
             
             lantern          = configFile.Bind("Buff Icons", "Bolstering Lantern", true, "");

@@ -267,7 +267,9 @@ namespace SimplifiedBuffIcons
 
         static void ExportTexture(this Sprite sprite, Color color, string buffName, bool baseIcon)
         {
-
+            if (!IconConfig.debugMode.Value)
+                return;
+            
             if (!Directory.Exists(SimplifiedBuffIconsMain.ExportDirectory))
             {
                 Directory.CreateDirectory(SimplifiedBuffIconsMain.ExportDirectory);
