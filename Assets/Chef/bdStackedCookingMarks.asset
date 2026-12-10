@@ -1,0 +1,78 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 47a8630d20e940779c56f10989d1d573, type: 3}
+  m_Name: bdStackedCookingMarks
+  m_EditorClassIdentifier: 
+  iconPath: 
+  iconSprite: {fileID: 21300000, guid: 35a08d9ec3324a2429e629453067ccf6, type: 3}
+  buffColor: {r: 1, g: 1, b: 1, a: 1}
+  canStack: 1
+  itemAssociation: []
+  eliteDef: {fileID: 0}
+  isDebuff: 0
+  isDOT: 0
+  ignoreGrowthNectar: 0
+  isCooldown: 0
+  isHidden: 0
+  flags: 0
+  stackingDisplayMethod: 0
+  displayOffset: 0
+  startSfx: {fileID: 0}
+  iconOverrides:
+  - iconOverride: {fileID: 21300000, guid: 84e367677882b934dbf885c48524ac33, type: 3}
+    colorOverride: {r: 1, g: 1, b: 1, a: 1}
+    marks: 0
+  - iconOverride: {fileID: 21300000, guid: 7cc6bc2eeb3623148bb216e36b5d8be7, type: 3}
+    colorOverride: {r: 1, g: 1, b: 1, a: 1}
+    marks: 1
+  - iconOverride: {fileID: 21300000, guid: c7cf21993fb3d4a42879c5e9f7cf558f, type: 3}
+    colorOverride: {r: 1, g: 1, b: 1, a: 1}
+    marks: 2
+  - iconOverride: {fileID: 21300000, guid: ac79e5e9eb9b07a429e995a5ee036861, type: 3}
+    colorOverride: {r: 1, g: 1, b: 1, a: 1}
+    marks: 3
+  - iconOverride: {fileID: 21300000, guid: 9842a756dc325c84b8f612abb931a5d6, type: 3}
+    colorOverride: {r: 1, g: 1, b: 1, a: 1}
+    marks: 4
+  - iconOverride: {fileID: 21300000, guid: bc9c0a11449536f4699903e32e2a9718, type: 3}
+    colorOverride: {r: 1, g: 1, b: 1, a: 1}
+    marks: 5
+  - iconOverride: {fileID: 21300000, guid: 2bbfe94dd2ce59645851e8c165e8577d, type: 3}
+    colorOverride: {r: 1, g: 1, b: 1, a: 1}
+    marks: 6
+  - iconOverride: {fileID: 21300000, guid: 429c3ba595d7cee4ea805b84b881ccaa, type: 3}
+    colorOverride: {r: 1, g: 1, b: 1, a: 1}
+    marks: 7
+  - iconOverride: {fileID: 21300000, guid: 2adf2dd1239401e458fadf71da66e918, type: 3}
+    colorOverride: {r: 1, g: 1, b: 1, a: 1}
+    marks: 8
+  - iconOverride: {fileID: 21300000, guid: 5e3e7498f0fb7fe40b0e33a3f25e4034, type: 3}
+    colorOverride: {r: 1, g: 1, b: 1, a: 1}
+    marks: 9
+  - iconOverride: {fileID: 21300000, guid: 20531111085d3e2418269d14383e9004, type: 3}
+    colorOverride: {r: 1, g: 1, b: 1, a: 1}
+    marks: 10
+  - iconOverride: {fileID: 21300000, guid: 940bd595ded99c948ab166ef96a5039e, type: 3}
+    colorOverride: {r: 1, g: 1, b: 1, a: 1}
+    marks: 11
+  - iconOverride: {fileID: 21300000, guid: 8dc16815d9ae2a748a5a10cb315b94af, type: 3}
+    colorOverride: {r: 1, g: 1, b: 1, a: 1}
+    marks: 12
+  - iconOverride: {fileID: 21300000, guid: bb964ce28632594439b9b79ab56008d0, type: 3}
+    colorOverride: {r: 1, g: 1, b: 1, a: 1}
+    marks: 13
+  - iconOverride: {fileID: 21300000, guid: 0d5e8827a9cd9354a80b2a42b477ae47, type: 3}
+    colorOverride: {r: 1, g: 1, b: 1, a: 1}
+    marks: 14
+  - iconOverride: {fileID: 21300000, guid: 110d713a39470574c8a86e6d57c524f9, type: 3}
+    colorOverride: {r: 1, g: 1, b: 1, a: 1}
+    marks: 15
