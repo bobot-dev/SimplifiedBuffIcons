@@ -29,7 +29,10 @@
         "Unity.ResourceManager.dll",
         "MonoMod.Utils.dll",
         "Mono.Cecil.Pdb.dll",
-        "AsyncManagement.dll"
+        "AsyncManagement.dll",
+        "ItemQualities.dll",
+        "R2API.ContentManagement.dll",
+        "MMHOOK_RoR2.dll"
     ],
     "autoReferenced": true,
     "defineConstraints": [],
