@@ -1,3 +1,10 @@
+# 1.1.1
+* Added Turned to Gold icon
+* Made Ritual Helmet Speed blue to match other speed buffs
+* Adjusted a few other icons
+* Fixed the mod not loading if Quality is installed
+
+
 # 1.1.0
 
 * Added config for toggling icon changes
